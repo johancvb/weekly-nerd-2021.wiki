@@ -8,7 +8,8 @@ A data warehouse is a central repository of integrated data from one or more ind
 ## What is an ETL-process?
 
 An ETL-process is a process that takes the data from different RDBMS (Relational Database Management Systems), extracts it, then transforms the data (such as applying concatenation reforms, etc.) and finally loading the data into the data warehouse system. The full definition of ETL is: Extract, Transform and Load. It's a recurring activity (daily, weekly, monthly, yearly) of a data warehouse and must be flexible, automated and well documented.
-What exactly happens in these stages of an ETL-process will be discussed next.
+What exactly happens in these stages of an ETL-process will be discussed next. A visual representation of the ETL-process is seen in the picture below:
+![](https://cdn.filestackcontent.com/auto_image//compress/cache=expiry:max/LjY9fP8fQWyBQ4aVlLy7)
 
 ### Extract 
 
