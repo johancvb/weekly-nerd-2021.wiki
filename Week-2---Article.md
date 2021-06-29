@@ -63,11 +63,15 @@ app.use(compression({
 
 
 ## How to test the result?
-Lighthouse/etc.?
+To see the results of your optimizations, you can generate a performance report by using, for example, Lighthouse. Lighthouse is a Google Chrome tool for improving the performance, quality, and correctness of your website by generating a report of it. To do this, open up Chrome DevTools with Ctrl + Shift + I, and open up the tab of Lighthouse. Generate a report, wait, and you'll see statistics of your website's performance and accessibility. The report gives feedback on what you can change to make the performance even more better. Keep in mind, how higher the performance of your website, how more happy visitors! 😀
 
 ## Sources
 
-https://en.wikipedia.org/wiki/Minification_(programming)
-https://ottball.com/content/images/2020/06/image-5-min.png
-https://www.digitalocean.com/community/tutorials/nodejs-compression
-https://www.npmjs.com/package/compression
+Wikipedia contributors. (2021, 7 mei). Minification (programming). Wikipedia. https://en.wikipedia.org/wiki/Minification_(programming)
+<br><br>
+[Lazy Loading]. (z.d.). Lazy Loading. https://ottball.com/content/images/2020/06/image-5-min.png
+<br><br>
+Chu, C. (2021, 22 maart). Getting Started with Compression in Node.js. DigitalOcean. https://www.digitalocean.com/community/tutorials/nodejs-compression
+<br><br>
+npm: compression. (2019, 18 maart). Npm. https://www.npmjs.com/package/compression
+<br><br>
