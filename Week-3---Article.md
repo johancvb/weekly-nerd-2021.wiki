@@ -1,4 +1,6 @@
-# Storing data in data warehouses
+# Storing data in data warehouses 💾
+
+In big organizations, big datasets can be an issue. How do you store this data, and what is the most efficient way to do this? What if the data keeps refreshing or gets added every day? The answer to these questions is just one simple term; Data Warehouses. In this article, I will explain what a data warehouse is, and what it can be used for.
 
 ## What is a data warehouse?
 
@@ -28,11 +30,17 @@ There are three ways to load data:
 2. Incremental load: Applying changes where necessary.
 3. Full refresh: All old data is removed from one or more tables and the data is reloaded.
 
+### Additional: Analyze
+
+Analyzing is not a part of the ETL-process, but is most likely to follow up the "Load" stage. In the analyzing stage, the data stored in the data warehouses is being analyzed. For organizations, this can lead to new insights in their datasets, or solve existing problems. Tools to analyze the data are, for example, Microsoft Power BI or Tableau. With both tools, you can create neat and clear data visualizations such as graphs, charts, and maps.
+
 ## Sources
 
-https://academy.capgemini.nl/trainingen/extract-transform-load
-https://www.ictportal.nl/ict-lexicon/datawarehousing-dwh
-
+ETL - Extract, Transform, Load. (z.d.). Capgemini Academy. https://academy.capgemini.nl/trainingen/data-analytics/etl-extract-transform-load
+<br><br>
+Portal, I. (2020, 28 juli). Waarom is datawarehousing belangrijk voor bedrijven om in te richten? ICT Portal. https://www.ictportal.nl/ict-lexicon/datawarehousing-dwh
+<br><br>
+https://cdn.filestackcontent.com/auto_image//compress/cache=expiry:max/LjY9fP8fQWyBQ4aVlLy7
 
 
 
