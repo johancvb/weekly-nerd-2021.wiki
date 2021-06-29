@@ -1,4 +1,4 @@
-# How to optimize your website performance? 📈
+# How to optimize your website's performance? 📈
 
 In this article, I will be explaining how to optimize your website's performance, which causes it to run faster. 
 While writing this article, I also will be using my own experiences with performance optimizations while working on projects in this minor.
