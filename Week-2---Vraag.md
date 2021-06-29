@@ -1,3 +1,9 @@
-# De vraag van de week
+# De vraag van deze week
+
+De vraag van deze week is:
 
 <blockquote>Je hebt geleerd hoe je toegankelijke websites kan maken. Een belangrijk uitgangspunt voor een digital designer is er voor zorgen dat een website door iedereen te gebruiken is. Toch zijn veel ontwikkelbedrijven zelf niet 'inclusive'. Ook de tech-industrie bestaat voor een groot deel uit dezelfde type personen en testen vervolgens hun websites bij weer dezelfde types, met stereotypering, vooroordelen en biased uitkomsten tot gevolg. Herken je dit als probleem? Moet dit veranderen? In wat voor team zie jij jezelf graag werken? Lees het artikel On racism and sexism in branding, user interface, and tech en het project Working towards a more inclusive design scene in The Netherlands en gebruik dit voor het beantwoorden van de vraag.</blockquote>
+
+# Zijn 'inclusive' bedrijven een ding?
+
+Ja, dat denk ik wel. Ik denk dat dit vooral in het verleden een groot probleem was. Grote bedrijven hadden vooral "oude witte mannen" in dienst, terwijl je eigenlijk steeds meer ziet dat bedrijven veel meer variërend zijn, als het gaat om etniciteit, geaardheid, of geloof. Dit is heel goed, want iedereen is natuurlijk gelijk. Stereotypes die al snel een vooroordeel hebben, zijn vaak het tegenovergestelde van de verwachtingen, en zijn nog vaak beter in sommige onderwerpen/technieken dan anderen. Dus in dat opzicht, vind ik dat het tegenwoordig veel beter gaat dan als hoe het in het verleden ging. Ik kan hier bovendien niet over beoordelen, want ik als "blanke man" heeft hier nooit last van. Maar als ik zo om me heen kijk, zie ik bij elk bedrijf verschillende soorten personen, met allemaal verschillende achtergronden, die een goed team vormen. 💪🏼
