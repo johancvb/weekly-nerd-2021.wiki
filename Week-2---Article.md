@@ -17,13 +17,26 @@ There are a lot of ways to optimize your website's performance. I give a various
 
 Code minification is a famous way to optimize the loading speed of your website. Basically, what code minification does, is removing unnecessary characters from your code without changing its functionality. Unnecessary characters include characters like spaces and new lines. Removing these characters will cause a faster loading speed, because the code is all on one line. Code minification reduces the size of the source code. This results in a faster transitioning speed from the server to the client. 
 
-To minify your code, you can use a JavaScript tool named Gulp.js. Here is an example I used in a project: 
+To minify your code, you can use a JavaScript tool named uglify.js. Here is an example I used in a project: 
 ```
 gulp.src('public/js/*.js')
         .pipe(uglify())
         .pipe(gulp.dest('public/dist'))
-
 ```
+
+The .pipe() function chains multiple tasks together. In this case, it 'uglifies' every '.js' file in the public folder.
+
+- Lazy Loading
+
+Lazy loading is an easy way to optimize your performance. When you're using lazy loading, the images on your page render when you're scrolling down. Instead of rendering it all at once, it renders when you're scrolling by the specific image.
+To implement the lazy loading feature in your code, just type the following into the <img> tag in your HTML file:
+```
+<img loading=lazy>
+```
+
+- Compression
+
+
 
 ## How to test the result?
 Lighthouse/etc.?
