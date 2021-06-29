@@ -14,6 +14,7 @@ Deepfakes are often in the news negatively. In fact, deepfake videos are being m
 ## How does it work?
 
 Deepfakes are being made by a technique, called Generative Adversarial Networks (GAN's). A GAN is made out of 2 neural networks; the generator & the discriminator. The first neural network, the generator, creates the new digital content. For example, a photo of a cat. The second neural network, the discriminator, determines if the content, in this case a photo of a cat, matches the features and characteristics of a cat. The discriminator judges this by the other photos of cats it had to process, also known as the training set. The generator and discriminator keep pushing information to each other, until the information gets so real that it can't be distinguished from real anymore. In the picture below, the working of a GAN is being shown.
+<br>
 ![Schematic of GAN](https://jarnoduursma.nl/app/uploads/2019/11/Wat-is-Deepfake-Spreker.png)
 
 
@@ -35,8 +36,12 @@ A deepfake is an interesting way of machine learning. It can be used in a good w
 
 ## Sources
 
-https://en.wikipedia.org/wiki/Deepfake#History
-https://www.mediawijsheid.nl/deep-fake/
-https://jarnoduursma.nl/blog/wat-is-deepfake/
-https://www.forbes.com/sites/jessedamiani/2019/09/03/a-voice-deepfake-was-used-to-scam-a-ceo-out-of-243000/?sh=f40e05d22416
+Damiani, J. (2019, 3 september). A Voice Deepfake Was Used To Scam A CEO Out Of $243,000. Forbes. https://www.forbes.com/sites/jessedamiani/2019/09/03/a-voice-deepfake-was-used-to-scam-a-ceo-out-of-243000/?sh=f40e05d22416
+<br>
+Wikipedia contributors. (2021, 17 juni). Deepfake. Wikipedia. https://en.wikipedia.org/wiki/Deepfake#History
+<br>
+J. (2021, 8 juni). Wat is Deepfake? En wat zijn de risico’s van deepfake? Jarno Duursma. https://jarnoduursma.nl/blog/wat-is-deepfake/
+<br>
+Van der Sluis, B. (2021, 19 maart). Zien is geloven? Zo ga je mediawijs om met deepfakes. Mediawijsheid.nl. https://www.mediawijsheid.nl/deepfake/
+<br>
 
