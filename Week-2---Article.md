@@ -1,6 +1,6 @@
-# How to optimize your website performance to the max? 📈
+# How to optimize your website performance? 📈
 
-In this article, I will be explaining how to optimize your website's performance, which causes it to run faster in the most optimal way possible. 
+In this article, I will be explaining how to optimize your website's performance, which causes it to run faster. 
 While writing this article, I also will be using my own experiences with performance optimizations while working on projects in this minor.
 
 ## What is performance optimization?
@@ -28,14 +28,38 @@ The .pipe() function chains multiple tasks together. In this case, it 'uglifies'
 
 - Lazy Loading
 
-Lazy loading is an easy way to optimize your performance. When you're using lazy loading, the images on your page render when you're scrolling down. Instead of rendering it all at once, it renders when you're scrolling by the specific image.
+Lazy loading is an easy way to optimize your performance. When you're using lazy loading, the images on your page render when you're scrolling down. Instead of rendering it all at once, it renders when you're scrolling by the specific image. I used lazy loading in my project which had a lot of images in it, and it saved a lot of loading time.
 To implement the lazy loading feature in your code, just type the following into the <img> tag in your HTML file:
 ```
 <img loading=lazy>
 ```
+To see a visual representation of lazy loading, here's a picture that explains it:
+<br>
+![](https://ottball.com/content/images/2020/06/image-5-min.png)
 
 - Compression
 
+In my project, I also used compression to optimize the performance of my website. Compression decreases the downloadable amount of data that’s served to users. For example; when you're visiting a website with files that aren't compressed, the full size of the files will be downloaded by your computer. If the files are using compression, the compressed files will load faster, and will use less bandwidth while downloading.
+To see how to implement compression, read the next steps:
+
+1. Install the npm compression package by entering the following command in your terminal:
+```
+npm install compression
+```
+
+2. Require the installed package by the following code line:
+```
+const compression = require('compression');
+```
+
+3. To compress the files, type the following code into your JS file:
+```
+app.use(compression({
+	level: 9
+}))
+```
+
+* Notice the 'level' option in the code; A higher level will result in better compression, but will take longer to complete. A lower level will result in less compression, but will be much faster. There is a maximum level of 12.
 
 
 ## How to test the result?
@@ -44,3 +68,6 @@ Lighthouse/etc.?
 ## Sources
 
 https://en.wikipedia.org/wiki/Minification_(programming)
+https://ottball.com/content/images/2020/06/image-5-min.png
+https://www.digitalocean.com/community/tutorials/nodejs-compression
+https://www.npmjs.com/package/compression
