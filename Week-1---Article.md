@@ -15,6 +15,7 @@ Deepfakes are often in the news negatively. In fact, deepfake videos are being m
 
 Deepfakes are being made by a technique, called Generative Adversarial Networks (GAN's). A GAN is made out of 2 neural networks; the generator & the discriminator. The first neural network, the generator, creates the new digital content. For example, a photo of a cat. The second neural network, the discriminator, determines if the content, in this case a photo of a cat, matches the features and characteristics of a cat. The discriminator judges this by the other photos of cats it had to process, also known as the training set. The generator and discriminator keep pushing information to each other, until the information gets so real that it can't be distinguished from real anymore. In the picture below, the working of a GAN is being shown.
 <br>
+
 ![Schematic of GAN](https://jarnoduursma.nl/app/uploads/2019/11/Wat-is-Deepfake-Spreker.png)
 
 
