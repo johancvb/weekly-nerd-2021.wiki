@@ -37,11 +37,11 @@ A deepfake is an interesting way of machine learning. It can be used in a good w
 ## Sources
 
 Damiani, J. (2019, 3 september). A Voice Deepfake Was Used To Scam A CEO Out Of $243,000. Forbes. https://www.forbes.com/sites/jessedamiani/2019/09/03/a-voice-deepfake-was-used-to-scam-a-ceo-out-of-243000/?sh=f40e05d22416
-<br>
+<br><br>
 Wikipedia contributors. (2021, 17 juni). Deepfake. Wikipedia. https://en.wikipedia.org/wiki/Deepfake#History
-<br>
+<br><br>
 J. (2021, 8 juni). Wat is Deepfake? En wat zijn de risico’s van deepfake? Jarno Duursma. https://jarnoduursma.nl/blog/wat-is-deepfake/
-<br>
+<br><br>
 Van der Sluis, B. (2021, 19 maart). Zien is geloven? Zo ga je mediawijs om met deepfakes. Mediawijsheid.nl. https://www.mediawijsheid.nl/deepfake/
-<br>
+<br><br>
 
