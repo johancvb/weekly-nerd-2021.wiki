@@ -1,6 +1,6 @@
 # Storing data in data warehouses 💾
 
-In big organizations, big datasets can be an issue. How do you store this data, and what is the most efficient way to do this? What if the data keeps refreshing or gets added every day? The answer to these questions is just one simple term; Data Warehouses. In this article, I will explain what a data warehouse is, and what it can be used for.
+In organizations and companies, big datasets can be an issue. How do you store this data, and what is the most efficient way to do this? What if the data keeps refreshing or gets added every day? The answer to these questions is just one simple term; Data Warehouses. In this article, I will explain what a data warehouse is, and what it can be used for.
 
 ## What is a data warehouse?
 
