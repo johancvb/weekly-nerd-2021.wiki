@@ -1,4 +1,4 @@
-# The world of Deepfakes
+# The world of deepfakes 🎥💻
 
 In this article, the famous and upcoming trend called "Deepfake" is being discussed. What is a deepfake, how can you spot a deepfake, what are the consequences? All of these questions will be answered in this article.
 
