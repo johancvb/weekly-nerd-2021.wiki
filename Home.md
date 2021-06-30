@@ -1,1 +1,1 @@
-Welcome to the weekly-nerd-2021 wiki!
+Kijk aan de rechterkant voor het menu naar de aantekeningen, vragen, en artikelen ➡➡➡➡➡➡➡➡➡➡➡➡➡➡
