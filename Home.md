@@ -1,3 +1,4 @@
 # Weekly Nerd 
 
-Kijk aan de rechterkant voor het menu naar de aantekeningen, vragen, en artikelen ➡
+Welkom op mijn Weekly Nerd Wiki!
+Check de rechterkant van de pagina voor het menu naar de aantekeningen, vragen, en artikelen ➡
