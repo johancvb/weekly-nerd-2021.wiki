@@ -12,4 +12,8 @@ Werken vooral met REACT, Typescript, en Prime
 
 Doen nu een project over agenda's voor huisartsen om tijdig roosters te maken voor dokters, rekening houdend met drukte, en feestdagen etc.
 
-Doen elke maand een soort meeting om te bespreken waar iedereen is
+Het heet Fastis
+
+Permissie systeem in applicatie die er voor zorgt dat niet iedereen alles kan zien bv
+
+Doen elke maand een soort meeting om te bespreken waar iedereen is.
