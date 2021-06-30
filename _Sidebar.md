@@ -7,7 +7,7 @@
 
 - [Zijn 'inclusive' bedrijven een ding?](https://github.com/johancvb/weekly-nerd-2021/wiki/Week-2---Vraag)
 
-- [Wat heb ik bij elk vak tijdens de minor geleerd?](https://github.com/johancvb/weekly-nerd-2021/wiki/Week-3---Vraag)
+- [Wat heb ik van elk vak tijdens de minor geleerd?](https://github.com/johancvb/weekly-nerd-2021/wiki/Week-3---Vraag)
 
 
 # **Articles** 🧾
