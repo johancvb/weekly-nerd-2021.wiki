@@ -1,5 +1,14 @@
 # **Notes** ✍🏼
 
+- [DEPT](https://github.com/johancvb/weekly-nerd-2021/wiki/Dept)
+
+- [Label A](https://github.com/johancvb/weekly-nerd-2021/wiki/Label-A)
+
+- [Build In Amsterdam](https://github.com/johancvb/weekly-nerd-2021/wiki/Build-In-Amsterdam)
+
+- [Triple](https://github.com/johancvb/weekly-nerd-2021/wiki/Triple)
+
+- [Mirabeau](https://github.com/johancvb/weekly-nerd-2021/wiki/Mirabeau)
 
 # **Questions** ❓
 
