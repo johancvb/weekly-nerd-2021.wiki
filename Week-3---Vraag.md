@@ -13,4 +13,18 @@ Bij WAFS heb ik voor het eerst gewerkt met API's. Überhaupt was webdesign redel
 
 - CSS To The Rescue (CSSttR)
 
-Zoals ik t
+Zoals ik al eerder had aangegeven tijdens de vraag van de eerste week, ben ik niet echt een frontender. Ik ben heel slecht met het designen van een website. Tijdens CSSttR merkte ik dit zeker; ik was inspiratieloos en veranderde de eerste paar weken vaak van idee, en moest ik dus helemaal opnieuw beginnen. Omdat ik zo vaak opnieuw begon, kwam ik uiteindelijk in tijdsnood, waardoor ik de eerste gelegenheid van het vak niet heb kunnen benutten. Voor de herkansing had ik mijn website helemaal omgegooid, ben ik weer helemaal opnieuw begonnen, en had ik uiteindelijk een voldoende gehaald met een (voor mijn doen) redelijk mooie website. Tijdens dit vak heb ik vooral geleerd om met (voor mij) nieuwe CSS-technieken te werken, zoals SVG's, animaties, transities, en dit in combinatie met de opgelegde restricties te combineren.
+
+- Progressive Web Apps (PWA)
+
+Tijdens het vak PWA heb ik voor het eerst gewerkt met een website maken op een server. Het was voor mij aan het begin even wennen, maar kwam al redelijk snel op schema. Het werken met Node.js, Express, EJS en packages kwam in dit vak voor het eerste ter sprake. Ik vond dit heel interessant om hierover te lezen, en allerlei nieuwe dingen te leren. Op het laatste werd het toch wel iets lastiger, vooral toen we gingen werken met service workers en performance optimizations. Ik had hier nog geen kennis over, dus moest ik me hierin verdiepen. Uiteindelijk heb ik dit vak voldoende afgerond, en heb ik de kennis die ik heb opgebouwd over het werken met Node.js (waarmee ik in alle vakken na PWA heb gewerkt) aan dit vak te danken.
+
+- Browser Technologies (BT)
+
+
+
+- Human Centered Design (HCD)
+
+Dit vak was by far het meest indrukwekkende vak van de minor. Tijdens HCD moesten we werken met echte mensen die een beperking hadden. Voordat we onze "opdrachtgever" met beperking hadden ontmoet, was ik best wel sceptisch over dit vak. Ik snapte niet echt wat het nut was, totdat ik de opdrachtgever, in mijn geval Marijn, had ontmoet. Na de eerste iteratie met Marijn moest ik letterlijk even bijkomen en verwerken wat ik zojuist had meegemaakt. Het was zo indrukwekkend en heftig om met zo'n persoon te praten/werken, dat ik dit vak nooit zal vergeten. Naast alle technieken qua accessibility die ik heb geleerd tijdens dit vak, heb ik ook vooral op persoonlijk vlak veel geleerd. Het klinkt misschien cliché, maar ik begreep tijdens dit project echt dat het internet voor iedereen beschikbaar en gebruikbaar moet zijn. Mensen die een beperking hebben, kunnen anders niks. Ook was dit vak vooral een 'reality check' voor mij geweest, omdat ik vaker moet beseffen hoe gelukkig ik moet zijn met wie ik ben en wat ik allemaal kan doen.
+
+- 
