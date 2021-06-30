@@ -21,10 +21,12 @@ Tijdens het vak PWA heb ik voor het eerst gewerkt met een website maken op een s
 
 - Browser Technologies (BT)
 
+Tijdens BT heb ik geleerd dat je tijdens het maken van een webapp met veel dingen rekening moet houden, en niet alleen met het coderen van het product. Naast het coderen komen er verschillende aspecten van accessibility kijken, en moet je rekening houden met de werking van je webapp als bijvoorbeeld een gebruiker geen JavaScript kan runnen. Of stel je bijvoorbeeld voor dat de gebruiker een oude browser gebruikt; wat gebeurt er als deze browser een functionaliteit niet ondersteund? Hoe vang je dit op? Met al deze kwesties moet rekening worden gehouden tijdens het maken van een webapp. Ook heb ik geleerd over de verschillende lagen tijdens het creëren van een webapp, feature detection, en over Progressive Enhancement, en hoe ik dit allemaal toe kan passen.
 
+-  Real Time Web (RTW)
+
+RTW was mijn favoriete vak van deze minor. Naast dat ik een leuke 'NBA player guesser''-game heb gemaakt, heb ik vooral met nieuwe technieken gewerkt. Ik heb namelijk tijdens dit vak met websockets gewerkt, iets waar ik nog nooit van had gehoord. Ondanks ik soms redelijk veel moeite had met het programmeren, bleef ik toch doorgaan. Door middel van hulp van teamgenoten en veel research doen op internet, heb ik dit vak gehaald. Dit vak heeft me geleerd om met websockets een multiplayer real time app te maken, iets waarvan ik nooit zou denken dat ik dit zou kunnen maken. Ik vond het vak zo leuk, dat ik van plan ben om mijn webapp uit te breiden, en te verbeteren als ik hiervoor de tijd heb.
 
 - Human Centered Design (HCD)
 
 Dit vak was by far het meest indrukwekkende vak van de minor. Tijdens HCD moesten we werken met echte mensen die een beperking hadden. Voordat we onze "opdrachtgever" met beperking hadden ontmoet, was ik best wel sceptisch over dit vak. Ik snapte niet echt wat het nut was, totdat ik de opdrachtgever, in mijn geval Marijn, had ontmoet. Na de eerste iteratie met Marijn moest ik letterlijk even bijkomen en verwerken wat ik zojuist had meegemaakt. Het was zo indrukwekkend en heftig om met zo'n persoon te praten/werken, dat ik dit vak nooit zal vergeten. Naast alle technieken qua accessibility die ik heb geleerd tijdens dit vak, heb ik ook vooral op persoonlijk vlak veel geleerd. Het klinkt misschien cliché, maar ik begreep tijdens dit project echt dat het internet voor iedereen beschikbaar en gebruikbaar moet zijn. Mensen die een beperking hebben, kunnen anders niks. Ook was dit vak vooral een 'reality check' voor mij geweest, omdat ik vaker moet beseffen hoe gelukkig ik moet zijn met wie ik ben en wat ik allemaal kan doen.
-
-- 
