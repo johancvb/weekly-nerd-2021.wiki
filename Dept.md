@@ -1,6 +1,7 @@
 # Aantekeningen Dept
 
 Presentatie van Raymond en Ilayda
+
 Ilayda is UX designer
 Zijn allebei oud CMD'ers
 
